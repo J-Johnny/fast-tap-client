@@ -1,0 +1,17 @@
+{
+  "name": "fast-tap",
+  "displayName": "FastTap",
+  "version": "0.1.0",
+  "description": "FastTap Cocos Creator 3.x client project.",
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {},
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "1b2ce269-a0e7-4415-82dd-5514731bd545"
+}

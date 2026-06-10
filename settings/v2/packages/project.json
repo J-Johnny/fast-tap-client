@@ -1,0 +1,33 @@
+{
+  "general": {
+    "designResolution": {
+      "width": 750,
+      "height": 1334,
+      "fitWidth": true,
+      "fitHeight": false
+    },
+    "orientation": {
+      "web-mobile": "portrait",
+      "wechatgame": "portrait",
+      "bytedance-mini-game": "portrait"
+    },
+    "startScene": "db://assets/scenes/Loading.scene"
+  },
+  "physics": {
+    "defaultGravity": {
+      "x": 0,
+      "y": -10,
+      "z": 0
+    }
+  },
+  "__version__": "1.0.6",
+  "fbx": {
+    "legacyFbxImporter": {
+      "visible": true
+    }
+  },
+  "script": {
+    "preserveSymlinks": true
+  },
+  "custom_joint_texture_layouts": []
+}

@@ -1,5 +1,6 @@
 import {
   _decorator,
+  Asset,
   Button,
   Color,
   Component,
@@ -132,7 +133,7 @@ export class Shop extends Component {
     viewportTransform.setContentSize(scrollAreaWidth, scrollAreaHeight);
 
     const mask = viewportNode.addComponent(Mask);
-    mask.type = Mask.Type.RECT;
+    mask.type = Mask.Type.GRAPHICS_RECT;
 
     const contentNode = new Node('ShopScrollContent');
     contentNode.layer = Layers.Enum.UI_2D;
@@ -500,7 +501,7 @@ export class Shop extends Component {
     }
   }
 
-  private loadResourceAsset<T>(resourcePath: string, assetType: new (...args: any[]) => T): Promise<T> {
+  private loadResourceAsset<T extends Asset>(resourcePath: string, assetType: new (...args: any[]) => T): Promise<T> {
     return new Promise((resolve, reject) => {
       resources.load(resourcePath, assetType, (error: Error | null, asset: T | null) => {
         if (error || !asset) {

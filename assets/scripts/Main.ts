@@ -1,5 +1,6 @@
 import {
   _decorator,
+  Asset,
   Button,
   Color,
   Component,
@@ -324,7 +325,7 @@ export class Main extends Component {
     }
   }
 
-  private loadResourceAsset<T>(resourcePath: string, assetType: new (...args: any[]) => T): Promise<T> {
+  private loadResourceAsset<T extends Asset>(resourcePath: string, assetType: new (...args: any[]) => T): Promise<T> {
     return new Promise((resolve, reject) => {
       resources.load(resourcePath, assetType, (error: Error | null, asset: T | null) => {
         if (error || !asset) {

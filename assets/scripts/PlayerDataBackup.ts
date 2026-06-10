@@ -64,10 +64,14 @@ export class PlayerDataBackup {
       return null;
     }
 
-    if ('snapshot' in response) {
+    if (this.isBackupResponse(response)) {
       return response.snapshot || null;
     }
 
     return response;
+  }
+
+  private isBackupResponse(response: BackupResponse | PlayerDataSnapshot): response is BackupResponse {
+    return 'snapshot' in response;
   }
 }

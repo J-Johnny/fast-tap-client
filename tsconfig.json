@@ -12,6 +12,7 @@
     "noImplicitAny": true,
     "strictNullChecks": true,
     "noImplicitReturns": true,
+    "skipLibCheck": true,
     "experimentalDecorators": true,
     "useDefineForClassFields": false,
     "baseUrl": ".",
@@ -25,18 +26,17 @@
       "@scenes/*": [
         "assets/scenes/*"
       ]
-    },
-    "types": []
+    }
   },
   "include": [
-    "assets/**/*.ts",
-    "extensions/**/*.ts"
+    "assets/**/*.ts"
   ],
   "exclude": [
     "node_modules",
     "library",
     "local",
     "temp",
-    "build"
+    "build",
+    "extensions"
   ]
 }
